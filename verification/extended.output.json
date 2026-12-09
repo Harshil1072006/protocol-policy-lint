@@ -1,0 +1,36 @@
+{
+  "as_of": "2026-05-01",
+  "declarations": [
+    {
+      "declaration": "T-01",
+      "exceptions_applied": [
+        {
+          "exception": "W1",
+          "expires": "2026-05-01",
+          "rule": "version_below_minimum"
+        }
+      ],
+      "issues": [
+        "protocol_sunset"
+      ],
+      "state": "review",
+      "transport": "example-secure-v2"
+    },
+    {
+      "declaration": "T-02",
+      "exceptions_applied": [],
+      "issues": [
+        "protocol_not_allowed",
+        "owner_missing",
+        "review_overdue",
+        "mutual_auth_not_declared",
+        "certificate_renewal_due"
+      ],
+      "state": "review",
+      "transport": "example-retired"
+    }
+  ],
+  "exception_count": 1,
+  "policy_id": "fixture-2026-05",
+  "review_count": 2
+}

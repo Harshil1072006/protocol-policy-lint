@@ -1,0 +1,49 @@
+{
+  "as_of": "2026-05-01",
+  "allowed_protocols": [
+    "example-secure-v2"
+  ],
+  "certificate_protocols": [
+    "example-secure-v2"
+  ],
+  "renewal_window_days": 30,
+  "declarations": [
+    {
+      "id": "T-02",
+      "transport": "example-retired",
+      "owner": "",
+      "review_due": "2026-04-01",
+      "mutual_auth_required": true,
+      "mutual_auth_declared": false,
+      "certificate_expires": "2026-05-08"
+    },
+    {
+      "id": "T-01",
+      "transport": "example-secure-v2",
+      "owner": "Platform",
+      "review_due": "2026-06-01",
+      "mutual_auth_required": true,
+      "mutual_auth_declared": true,
+      "certificate_expires": "2026-09-01",
+      "version": "2.3"
+    }
+  ],
+  "policy_id": "fixture-2026-05",
+  "protocol_lifecycle": {
+    "example-secure-v2": {
+      "minimum_version": "2.4",
+      "sunset": "2026-05-01"
+    }
+  },
+  "exceptions": [
+    {
+      "id": "W1",
+      "declaration": "T-01",
+      "rule": "version_below_minimum",
+      "start": "2026-04-30",
+      "expires": "2026-05-01",
+      "approved_by": "Synthetic reviewer",
+      "rationale": "Scheduled inventory migration"
+    }
+  ]
+}

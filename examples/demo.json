@@ -1,0 +1,30 @@
+{
+  "as_of": "2026-05-01",
+  "allowed_protocols": [
+    "example-secure-v2"
+  ],
+  "certificate_protocols": [
+    "example-secure-v2"
+  ],
+  "renewal_window_days": 30,
+  "declarations": [
+    {
+      "id": "T-02",
+      "transport": "example-retired",
+      "owner": "",
+      "review_due": "2026-04-01",
+      "mutual_auth_required": true,
+      "mutual_auth_declared": false,
+      "certificate_expires": "2026-05-08"
+    },
+    {
+      "id": "T-01",
+      "transport": "example-secure-v2",
+      "owner": "Platform",
+      "review_due": "2026-06-01",
+      "mutual_auth_required": true,
+      "mutual_auth_declared": true,
+      "certificate_expires": "2026-09-01"
+    }
+  ]
+}

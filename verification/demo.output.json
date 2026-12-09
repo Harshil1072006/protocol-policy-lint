@@ -1,0 +1,28 @@
+{
+  "as_of": "2026-05-01",
+  "declarations": [
+    {
+      "declaration": "T-01",
+      "exceptions_applied": [],
+      "issues": [],
+      "state": "pass",
+      "transport": "example-secure-v2"
+    },
+    {
+      "declaration": "T-02",
+      "exceptions_applied": [],
+      "issues": [
+        "protocol_not_allowed",
+        "owner_missing",
+        "review_overdue",
+        "mutual_auth_not_declared",
+        "certificate_renewal_due"
+      ],
+      "state": "review",
+      "transport": "example-retired"
+    }
+  ],
+  "exception_count": 0,
+  "policy_id": "unversioned",
+  "review_count": 1
+}

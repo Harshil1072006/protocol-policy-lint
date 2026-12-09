@@ -1,0 +1,31 @@
+{
+  "role": "NCCS Telecom Security Intern",
+  "project": "protocol-policy-lint",
+  "tests_passed": 6,
+  "scenarios": {
+    "demo": {
+      "fixture_sha256": "517e9c538dd26888e065486caac1c7ab0fa5151cb050fc5332e5c901fd9a8bc6",
+      "output_sha256": "b298def487e73fdc3c314be255c4f806163abc3545fbd5814288c9e937145443",
+      "repeat_runs_identical": true,
+      "top_level_output": [
+        "as_of",
+        "declarations",
+        "exception_count",
+        "policy_id",
+        "review_count"
+      ]
+    },
+    "extended": {
+      "fixture_sha256": "6214469cf7fed9e72453710306077ff6051744cbf8f60fcb33219e13b20b6323",
+      "output_sha256": "3249e83841b059116297e41dc61111155876b70e816388909d840a791b684f60",
+      "repeat_runs_identical": true,
+      "top_level_output": [
+        "as_of",
+        "declarations",
+        "exception_count",
+        "policy_id",
+        "review_count"
+      ]
+    }
+  }
+}
